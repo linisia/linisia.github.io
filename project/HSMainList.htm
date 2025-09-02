@@ -1,0 +1,240 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+	<title></title>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8">
+	<link href="../css/common.css" rel="stylesheet" type="text/css">
+	<script language="JavaScript" src="http://ndevep.knou.ac.kr/EP/htdocs/sha1-min.js"></script>
+  <script language="javascript" src="../js/common.js"></script>
+	<script language="javascript" src="/common/js/commonfn.js"></script>
+<script language="javascript">
+<!--
+	function fnOnload() {
+		document.form2.screen.value = screen.width + "," + screen.height;
+		document.form1.userID.focus();
+	}
+//-->
+</script>		
+</head>
+
+<body class="bg">
+
+<div id="body">
+
+	<!-- head -->
+	<div id="head">
+	<SCRIPT LANGUAGE='javascript' SRC="../js/main.js"></SCRIPT>
+		<!-- gnb menu -->
+		
+		<div id="Layer1" style="position:absolute; left:750px; top:8px; width:250px; height:61px; z-index:2;">
+			<table border=0 cellpadding="0" cellspacing="0">
+			<tr>
+				<td class="gnb">
+					<a href="../home/HSMainList.htm"><img src="../images/gnb_m01.gif"></a><img src="../images/gnb_dot.gif">
+					<script language="javascript">
+						if(login) {
+							document.write("<a href='javascript:ClearCookie()'><img src='../images/gnb_m06.gif'></a>");
+							document.write('<img src="../images/gnb_dot.gif">');
+							document.write('<a href="../myhome/HSMyHResultList.htm"><img src="../images/gnb_m03.gif"></a>');
+						}else{
+							document.write("<a href='http://ndevep.knou.ac.kr'><img src='../images/gnb_m02.gif'></a>");
+						}
+					</script>
+					<img src="../images/gnb_dot.gif">
+					<!--<a href="http://ndevportal.knou.ac.kr/portal/eco/main.do" target="_new"><img src="../images/gnb_m04.gif"></a>
+                    <img src="../images/gnb_dot.gif">-->
+					<a href="../sitemap/HSSitemapDetail.htm"><img src="../images/gnb_m05.gif"></a>
+				</td>
+			</tr>
+			</table>
+		</div>
+		
+		
+		<!-- gnb menu //-->		
+
+	</div>
+	<!-- head //-->
+
+	<!-- main contents -->	
+	<div id="cont">
+		
+		<!-- top menu -->
+		<div id="tmenu">
+			<div id="mn">
+				
+				<div class="mainmenus">
+				<img src="../images/tmenu01.gif" alt="상담실소개 바로가기" name="topMenu1" id="topMenu1" onClick="javascript:frameUrlGo('../about/HSIntroDetail.htm');" onMouseOver="mainmenu(this,'tmn',1)">
+				<img src="../images/tmenu03.gif" alt="온라인자가진단 바로가기" name="topMenu3" id="topMenu3" onClick="javascript:frameUrlGo('../selfTest/HSSelfTestInfoDetail.htm');" onMouseOver="mainmenu(this,'tmn',2)">
+				<img src="../images/tmenu02.gif" alt=" 온라인상담 바로가기" name="topMenu2" id="topMenu4" onClick="javascript:frameUrlGo('../counsel/HSEmailCGuideDetail.htm');" onMouseOver="mainmenu(this,'tmn',3)">
+				<img src="../images/tmenu04.gif" alt="오프라인상담신청 바로가기" name="topMenu4" id="topMenu3" onClick="javascript:frameUrlGo('../offCounsel/HSAllGuideDetail.htm');" onMouseOver="mainmenu(this,'tmn',4)">
+
+				<img src="../images/tmenu05.gif" alt="자료실 바로가기" name="topMenu5" id="topMenu5" onClick="javascript:frameUrlGo('../fileData/HSDStuTechList.htm');" onMouseOver="mainmenu(this,'tmn',5)">
+				<img  src="../images/tmenu06.gif" alt="공지 문의 바로가기" onMouseOver="mainmenu(this,'tmn',6)" id="topMenu6" onClick="javascript:frameUrlGo('../notice/HSNoticeList.htm');">				</div>
+				
+<div class="sub">
+					<!-- 상담실소개  하위메뉴  -->
+					<div class="sub01" style="display:none;" id="tmn1" >
+						<a href="../about/HSIntroDetail.htm"><img src="../images/tmenu01_sub01.gif" onload="imgchange(this);"></a>
+						<a href="../about/HSBusIntroDetail.htm"><img src="../images/tmenu01_sub02.gif" onload="imgchange(this);"></a>
+						<a href="../about/HSOrganDetail.htm"><img src="../images/tmenu01_sub03.gif" onload="imgchange(this);"></a>
+						<a href="../about/HSLoction1Detail.htm"><img src="../images/tmenu01_sub04.gif" onload="imgchange(this);"></a>
+					</div>
+					<!-- 상담실소개  하위메뉴  //-->
+
+					<!-- 온라인 자가진단 하위메뉴  -->
+					<div class="sub02" style="display:none;" id="tmn2" >
+						<a href="../selfTest/HSSelfTestInfoDetail.htm"><img src="../images/tmenu04_sub01.gif" onload="imgchange(this);"></a>
+						<a href="../selfTest/HSSelfTest2Insert.htm"><img src="../images/tmenu04_sub02.gif" onload="imgchange(this);"></a>
+						<a href="../selfTest/HSSelfTest3Insert.htm"><img src="../images/tmenu04_sub03.gif" onload="imgchange(this);"></a>
+						<a href="http://www.work.go.kr/wnwiPsychoTest" target="_new"><img src="../images/tmenu04_sub04.gif" onload="imgchange(this);"></a>
+					</div>
+					<!-- 온라인 자가진단 하위메뉴  //-->
+
+					<!-- 온라인상담 하위메뉴  -->
+					<div class="sub03" style="display:none;" id="tmn3" >
+						<a href="../counsel/HSEmailCGuideDetail.htm"><img src="../images/tmenu03_sub01.gif" onload="imgchange(this);"></a>
+						<a href="../counsel/HSEmailCounList.htm"><img src="../images/tmenu03_sub02.gif" onload="imgchange(this);"></a>
+                        <a href="../counsel/HSPoneCounGDetail.htm"><img src="../images/tmenu03_sub03.gif" onload="imgchange(this);"></a>
+                        <a href="../counsel/HSChattingCounGDetail.htm"><img src="../images/tmenu03_sub04.gif" onload="imgchange(this);"></a>
+
+					</div>
+					<!-- 온라인상담 하위메뉴  //-->
+                    
+                    					<!-- 오프라인 상담신청 하위메뉴  -->
+					<div class="sub04" style="display:none;" id="tmn4" >
+<!--						<a href="../offCounsel/HSAllGuideDetail.htm"><img src="../images/tmenu02_sub01.gif" onload="imgchange(this);"></a>
+						<a href="../offCounsel/HSIndiCounDetail.htm"><img src="../images/tmenu02_sub02.gif" onload="imgchange(this);"></a>
+						<a href="../offCounsel/HSCounTestDetail.htm"><img src="../images/tmenu02_sub03.gif" onload="imgchange(this);"></a>
+-->						<a href="../offCounsel/HSAllGuideDetail.htm"><img src="../images/tmenu02_sub00.gif" onload="imgchange(this);"></a>
+						<a href="../offCounsel/HSGroupCounList.htm"><img src="../images/tmenu02_sub04.gif" onload="imgchange(this);"></a>
+						<a href="../offCounsel/HSWorkshopList.htm"><img src="../images/tmenu02_sub05.gif" onload="imgchange(this);"></a>
+					</div>
+					<!-- 오프라인 상담신청 하위메뉴  //-->
+
+					<!-- 자료실 하위메뉴  -->
+					<div class="sub05" style="display:none;" id="tmn5" >
+						<a href="../fileData/HSDStuTechList.htm"><img src="../images/tmenu05_sub01.gif" onload="imgchange(this);"></a>
+						<a href="../fileData/HSDJobList.htm"><img src="../images/tmenu05_sub02.gif" onload="imgchange(this);"></a>
+						
+						<a href="../fileData/HSDEmotionList.htm"><img src="../images/tmenu05_sub03.gif" onload="imgchange(this);"></a>
+                        <a href="../fileData/HSDFrendshipList.htm"><img src="../images/tmenu05_sub04.gif" onload="imgchange(this);"></a>
+						<a href="../fileData/HSDSexList.htm"><img src="../images/tmenu05_sub05.gif" onload="imgchange(this);"></a>
+						<!--<a href="../fileData/HSIndiCounExList.htm"><img src="../images/tmenu05_sub06.gif" onload="imgchange(this);"></a>-->
+						<a href="../fileData/HSDBookList.htm"><img src="../images/tmenu05_sub07.gif" onload="imgchange(this);"></a>
+						<a href="../fileData/HSDLinkSiteDetail.htm"><img src="../images/tmenu05_sub08.gif" onload="imgchange(this);"></a>
+					</div>
+					<!-- 자료실 하위메뉴  //-->
+
+					<!-- 공지&문의 하위메뉴  -->
+					<div class="sub06" style="display:none;" id="tmn6" >
+						<a href="../notice/HSNoticeList.htm"><img src="../images/tmenu06_sub01.gif" onload="imgchange(this);"></a>
+						<!--<a href="../notice/HSQnaList.htm"><img src="../images/tmenu06_sub02.gif" onload="imgchange(this);"></a>-->
+						<a href="../notice/HSOpenCounList.htm"><img src="../images/tmenu06_sub03.gif" onload="imgchange(this);"></a>
+					</div>
+					<!-- 공지&문의 하위메뉴  //-->
+
+				</div>
+
+			</div>
+		</div>
+		<!-- top menu //-->
+
+		<!-- left -->
+		<div id="l">			
+			<!-- login -->			
+			<script type="text/javascript" src="../js/loginCheckMain.js"></script>
+			<!-- login //-->
+			
+			<!-- 공지사항 -->
+			<img src="../images/tit_main01.gif" usemap="#more01">
+			<map name="more01">
+				<area shape="rect" href="../notice/HSNoticeList.htm" coords="165,7,189,12" alt="공지사항">
+			</map>
+			
+			<iframe src="http://ndevep.knou.ac.kr/portal/epo/service/initIntgBdotList.do?blbdNo=3182&skinCd=gr_fram" width="200" height="70" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" name="list1" id="list1"></iframe>
+			
+			<!--table cellpadding="0" cellspacing="0" class="tbl03" style="margin-bottom:10px;">
+			<tr>
+				<td><img src="../images/bul_arrow01.gif" align="absmiddle"> <a href="#">심리상담 공지사항입니다.</a></td>
+			</tr>
+			<tr>
+				<td><img src="../images/bul_arrow01.gif" align="absmiddle"> <a href="#">교육원 소식입니다.</a></td>
+			</tr>
+			<tr>
+				<td class="none"><img src="../images/bul_arrow01.gif" align="absmiddle"> <a href="#">교육원 소식입니다.</a></td>
+			</tr>
+			</table-->
+			<!-- 공지사항 //-->
+			
+			<img src="../images/img_main01.gif">
+
+		</div>
+		<!-- left //-->
+
+		<!-- center -->
+		<div id="c">
+			<!-- 온라인 상담/온라인 자가진단 -->
+            <a href="../selfTest/HSSelfTestInfoDetail.htm"><img src="../images/img_main03.gif"></a>
+			<a href="../counsel/HSEmailCGuideDetail.htm"><img src="../images/img_main02.gif"></a>
+			
+			<!-- 온라인 상담/온라인 자가진단 //-->
+			
+			<!-- 오프라인 상담신청 -->
+			<div style="margin-top:11px"><img src="../images/img_main04.gif" usemap="#off"></div>
+			<map name="off">
+<!--				<area shape="rect" href="javascript:checkingUrl('../offCounsel/HSPIndiRe1Insert.htm');" coords="203,31,244,80" alt="개인상담">
+				<area shape="rect" href="javascript:checkingUrl('../offCounsel/HSPTRe1Insert.htm');" coords="257,31,299,80" alt="심리검사">
+-->
+                <area shape="rect" href="javascript:checkingUrl('../offCounsel/HSPGReservList.htm');" coords="260,16,328,75" alt="집단상담 바로가기">
+				<area shape="rect" href="javascript:checkingUrl('../offCounsel/HSWorkshopList.htm');" coords="336,17,404,74" alt="워크숍 및 특강 바로가기">
+			</map>
+			<!-- 오프라인 상담신청 //-->	
+
+		</div>
+		<!-- center //-->
+
+		<!-- right -->
+		<div id="r">
+			<!-- 통합검색 -->
+			<form name="frm">
+			<div id="seh01">			
+			<input type="text" style="width:150px;" name="usersearch" onKeyPress="if(event.keyCode==13) {totalsearch();return false;}">
+			<a href="javascript:totalsearch()"><img src="../images/btn_seh01.gif" align="absmiddle"></a>
+			</div>
+			</form>
+			<!-- 통합검색 //-->
+
+			<!-- 자료실 -->
+			<div style="margin-top:20px"><img src="../images/img_main05.gif" usemap="#data"></div>
+			<map name="data">
+				<area shape="rect" href="../fileData/HSDStuTechList.htm" coords="4,24,66,44" alt="학습전략">
+				<area shape="rect" href="../fileData/HSDJobList.htm" coords="69,24,130,44" alt="진로">
+				<area shape="rect" href="../fileData/HSDEmotionList.htm" coords="133,24,195,44" alt="정서">
+				<area shape="rect" href="../fileData/HSDFrendshipList.htm" coords="4,48,66,68" alt="대인관계">
+				<area shape="rect" href="../fileData/HSDSexList.htm" coords="69,48,130,68" alt="성">
+			</map>
+			<!-- 자료실 //-->
+
+			<!-- 자유게시판 -->
+			<div style="margin-top:20px"><img src="../images/tit_main02.gif" usemap="#more03"></div>
+			<map name="more03">
+				<area shape="rect" href="../notice/HSOpenCounList.htm" coords="165,7,189,12" alt="공지사항">
+              </map>  <iframe src="http://ndevep.knou.ac.kr/portal/epo/service/initIntgBdotList.do?blbdNo=3181" width="200" height="70" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" name="list1" id="list1"></iframe>
+			
+			<!-- 자유게시판 //-->
+
+		</div>
+		<!-- right //-->
+
+	</div>	
+	<!-- main contents //-->	
+
+<!-- foot -->
+<div id="foot"></div>
+<!-- foot //-->
+
+</div>
+</body>
+</html>
+<iframe src="/common/HCSDCLog.jsp?servername=심리상담&serverURL=http://devcounseling.knou.ac.kr&servicegroupname=메인화면&servicemenuname=메인화면" width="0" height="0" border="0">
+<iframe src="/common/openHomePopup.do?methodValue=openList&mbr_dc=HS" height="0" boder="0"></iframe>
